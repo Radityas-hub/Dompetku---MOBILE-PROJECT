@@ -2,6 +2,8 @@
 
 Aplikasi mobile pencatatan keuangan pribadi multi mata uang berbasis **Flutter** untuk tugas **UAS Pemrograman Mobile**, dirancang dengan sistem visual **Clean Lime Bento Fintech** (Bahasa Indonesia).
 
+![Dompetku App Showcase](docs/screenshots/dompetku_showcase.jpg)
+
 ## Identitas Mahasiswa
 - **Nama:** I Made Sutha Raditya
 - **NIM:** 2401020046
@@ -100,16 +102,11 @@ test/
    File APK hasil build tersedia di `build/app/outputs/flutter-apk/app-release.apk`.
 
 ## Screenshot Aplikasi
-<!-- Screenshot akan diisi setelah tangkapan layar aplikasi ditambahkan ke folder docs/screenshots/ -->
 
-| Beranda | Catat Transaksi |
-| :---: | :---: |
-| *Akan ditambahkan (`docs/screenshots/beranda.png`)* | *Akan ditambahkan (`docs/screenshots/catat_transaksi.png`)* |
+| 1. Onboarding Multi Mata Uang | 2. Catat Transaksi & Live Dampak | 3. Beranda (Ringkasan Bulan Ini) |
+| :---: | :---: | :---: |
+| ![Onboarding Multi Mata Uang](docs/screenshots/01_onboarding.jpg) | ![Catat Transaksi](docs/screenshots/02_catat_transaksi.jpg) | ![Beranda](docs/screenshots/03_beranda.jpg) |
 
-| Anggaran | Analitik |
-| :---: | :---: |
-| *Akan ditambahkan (`docs/screenshots/anggaran.png`)* | *Akan ditambahkan (`docs/screenshots/analitik.png`)* |
-
-| Riwayat & Ekspor CSV | Onboarding |
-| :---: | :---: |
-| *Akan ditambahkan (`docs/screenshots/riwayat_csv.png`)* | *Akan ditambahkan (`docs/screenshots/onboarding.png`)* |
+| 4. Kotak Masuk Notifikasi | 5. Anggaran & Status Kategori | 6. Analitik & Ekspor CSV |
+| :---: | :---: | :---: |
+| ![Kotak Masuk Notifikasi](docs/screenshots/04_notifikasi.jpg) | ![Anggaran dan Kategori](docs/screenshots/05_anggaran.jpg) | ![Analitik dan Ekspor CSV](docs/screenshots/06_analitik_csv.jpg) |
