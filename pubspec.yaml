@@ -1,0 +1,35 @@
+name: dompetku
+description: "Dompetku - Dompet Pribadi Multi Mata Uang (Tugas UAS Pemrograman Mobile)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  sqflite: ^2.4.1
+  path: ^1.9.1
+  shared_preferences: ^2.3.3
+  http: ^1.2.2
+  fl_chart: ^0.70.2
+  intl: ^0.20.2
+  image_picker: ^1.1.2
+  google_mlkit_text_recognition: ^0.15.0
+  notification_listener_service: ^0.3.5
+  path_provider: ^2.1.5
+  share_plus: ^10.1.4
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
