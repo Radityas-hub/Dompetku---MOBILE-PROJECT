@@ -8,6 +8,7 @@ Aplikasi mobile pencatatan keuangan pribadi multi mata uang berbasis **Flutter**
 - **Nama:** I Made Sutha Raditya
 - **NIM:** 2401020046
 - **Judul Aplikasi:** Dompetku (Dompet Pribadi Multi Mata Uang)
+- **Video Demo Aplikasi (Loom):** [Tonton Demo Dompetku di Loom](https://www.loom.com/share/32f9459c026d42339f5a3a3ddb610361)
 
 ## Fitur Utama
 1. **Splash Screen & Onboarding Interaktif (4 Slide)**
